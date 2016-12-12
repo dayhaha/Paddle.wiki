@@ -12,7 +12,7 @@
 如下，用户mega-xu提完PR之后，在dayhaha账户下面会显示有一个Pull requests。
 [[https://github.com/dayhaha/Paddle/blob/img/img/5.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/6.png]]
-  进入详细的界面可以看到用户的评论，以及PR的文件改动，上图可以看到用户mega-xu只是在touch_by_dayahah.txt中增加了新的一行。右边的界面，可以对改动的代码进行评论。
+  进入详细的界面可以看到用户的评论，以及PR的文件改动，下图可以看到用户mega-xu只是在touch_by_dayahah.txt中增加了新的一行。右边的界面，可以对改动的代码进行评论。
 [[https://github.com/dayhaha/Paddle/blob/img/img/7.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/8.png]]
 Dayhaha用户如果认为没有问题，就可以进行代码的merge。
