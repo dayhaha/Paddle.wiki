@@ -9,16 +9,17 @@
  如果合并没有冲突，则下面会显示Able to merge的绿字。然后就可以留下PR的评论，点击Create pull request完成PR的提交。
 [[https://github.com/dayhaha/Paddle/blob/img/img/4.png]]
 ### 在被fork的账户dayhaha这边完成PR的处理和merge。(dayhaha用户进行操作)
+如下，用户mega-xu提完PR之后，在dayhaha账户下面会显示有一个Pull requests。
 [[https://github.com/dayhaha/Paddle/blob/img/img/5.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/6.png]]
- 如上，用户mega-xu提完PR之后，在dayhaha账户下面会显示有一个Pull requests。
+  进入详细的界面可以看到用户的评论，以及PR的文件改动，上图可以看到用户mega-xu只是在touch_by_dayahah.txt中增加了新的一行。右边的界面，可以对改动的代码进行评论。
 [[https://github.com/dayhaha/Paddle/blob/img/img/7.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/8.png]]
- 进入详细的界面可以看到用户的评论，以及PR的文件改动，上图可以看到用户mega-xu只是在touch_by_dayahah.txt中增加了新的一行。右边的界面，可以对改动的代码进行评论。
+Dayhaha用户如果认为没有问题，就可以进行代码的merge。
 [[https://github.com/dayhaha/Paddle/blob/img/img/9.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/10.png]]
-Dayhaha用户如果认为没有问题，就可以进行代码的merge。
+Merge成功，PR处理完成，这样dayhaha/paddle相应的文件就接受了用户mega-xu的修改了。
 [[https://github.com/dayhaha/Paddle/blob/img/img/11.png]]
 [[https://github.com/dayhaha/Paddle/blob/img/img/12.png]]
-Merge成功，PR处理完成，这样dayhaha/paddle相应的文件就接受了用户mega-xu的修改了。
+
 
