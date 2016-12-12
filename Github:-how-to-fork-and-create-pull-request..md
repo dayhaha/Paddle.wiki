@@ -1,6 +1,6 @@
 # Github fork和提PR流程
 ## Fork其他人的repo（以下演示用户mega-xu去fork dayhaha的paddle然后提交PR）
-## 按照http://www.paddlepaddle.org/doc/build/contribute_to_paddle.html的流程修改代码并提交到自己的github。
+## 按照 http://www.paddlepaddle.org/doc/build/contribute_to_paddle.html 的流程修改代码并提交到自己的github。
 ## 进入自己的github提交PR
 ### 修改base fork和head fork的选项。以下修改表示要从mega-xu/Paddle的xujun_doc_cn分支提交到dayhaha/Paddle的rec_ch分支。
 ### 如果合并没有冲突，则下面会显示Able to merge的绿字。然后就可以留下PR的评论，点击Create pull request完成PR的提交。
